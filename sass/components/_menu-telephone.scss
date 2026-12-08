@@ -10,13 +10,13 @@
     padding: 0 10px;
 
     @media screen and (max-width: 459px) {
-    margin-bottom: 10px;
-    display: flex;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    justify-content: center;
-    -ms-flex-preferred-size: 50%;
-    flex-basis: 50%;
+        margin-bottom: 10px;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+        -ms-flex-preferred-size: 50%;
+        flex-basis: 50%;
     }
     
 }
